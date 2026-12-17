@@ -66,8 +66,8 @@ I'm not interested in simply keeping up with technology. I'm interested in under
 ## Education
 
 **Full Sail University**
-- Associate of Science in Information Technology — In Progress
-- Bachelor of Science in Cybersecurity — Planned Academic Pathway
+- Associate of Science in Information Technology — 
+- Bachelor of Science in Cybersecurity — In Progress
 
 ---
 
